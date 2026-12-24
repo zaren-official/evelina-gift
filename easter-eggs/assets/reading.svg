@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 214">
+<defs>
+ <linearGradient id="book" x2="0" y2="1"><stop stop-color="#c17785"/><stop offset=".13" stop-color="#793952"/><stop offset=".65" stop-color="#54263f"/><stop offset="1" stop-color="#311f32"/></linearGradient>
+ <linearGradient id="wax"><stop stop-color="#a97363"/><stop offset=".45" stop-color="#ffdeb4"/><stop offset=".8" stop-color="#ffedc8"/><stop offset="1" stop-color="#bc7870"/></linearGradient>
+ <linearGradient id="leaf" x2=".95" y2=".2"><stop stop-color="#745267"/><stop offset=".75" stop-color="#d89f84"/><stop offset="1" stop-color="#764359"/></linearGradient>
+ <g id="spine"><path d="M20 0H198Q191 15 198 30H20Q5 16 20 0" fill="url(#book)" stroke="#b57f74"/><path d="M192 5H66V25H192" fill="none" stroke="#b58776"/><path d="M27 1V29M34 1V29M50 1V29M57 1V29M177 1V29M182 1V29" stroke="#e6ac84" fill="none" stroke-width="2"/><path fill="#f3c59a" d="M112 7Q114 15 143 15Q114 15 112 23Q110 15 81 15Q110 15 112 7"/></g>
+</defs>
+<ellipse cx="118" cy="201" rx="117" ry="10" fill="#17101b"/>
+<use href="#spine" transform="translate(-2 163) scale(1.13 1.2)"/>
+<path d="M26 133H219Q227 147 219 163H26Q31 149 26 133" fill="url(#leaf)" stroke="#38273b" stroke-width="5"/>
+<path d="M30 142H217M32 147H206M31 154H214" stroke="#614155" opacity=".7"/>
+<path d="M140 144L165 144L158 186L148 175L133 184Z" fill="#dd829a"/>
+<use href="#spine" transform="translate(27 105) scale(.87 .95)"/>
+<path fill="url(#wax)" d="M68 97H167Q160 109 118 106Q77 109 68 97"/>
+<rect fill="url(#wax)" x="87" y="46" width="60" height="52" rx="5"/>
+<path fill="#ffe1ba" d="M87 49Q97 40 122 45Q145 41 147 49L145 70Q140 76 139 68V57Q131 51 129 60L128 80Q123 87 120 79V60Q116 52 111 61Q107 67 104 60Q102 51 97 55L96 65Q91 70 87 64Z"/>
+<path d="M116 48L115 36" stroke="#642e40" stroke-width="3"/>
+
+</svg>

@@ -1,0 +1,40 @@
+@charset "UTF-8";
+.f-envelope { isolation:isolate; touch-action:manipulation }
+.f-envelope .fe-base,.f-envelope .fe-layer,.f-envelope .fe-page,.f-envelope .fe-light,.f-envelope .fe-haze,.f-envelope .fe-gloss {
+  display:block;position:absolute;inset:0;width:100%;height:100%;pointer-events:none
+}
+.f-envelope .fe-base {
+  border-radius:1.75% / 2.8%;
+  background:linear-gradient(180deg,#9d5262,#c78187 34%,#f9c5be);
+  box-shadow:0 20px 34px #0e030a8c,0 6px 12px #20041156,0 0 42px #f4a19d24
+}
+.f-envelope .fe-layer {overflow:visible}
+.f-envelope .fe-flap { transform-origin:50% 0; filter:drop-shadow(0 4px 3px #4e0b235c) }
+.f-envelope .fe-page {
+  inset:3% 4%;width:92%;height:93%;border-radius:1.5%;
+  background:url(../images/keepsake.svg) center 15% / 38% auto no-repeat, url(../images/grain.svg),linear-gradient(155deg,#fffcf4,#ffe5d9);
+  outline:1px solid #c7866988;outline-offset:-6px;background-blend-mode:normal,soft-light,normal;
+  box-shadow:0 -1px 5px #bf627145
+}
+.f-envelope .fe-page::after {
+  content:"Эвелина";display:block;position:absolute;top:41%;width:100%;text-align:center;
+  font:italic 500 min(8vw,5.6svh,54px)/1 Cormorant,Georgia,serif;color:#904758
+}
+.f-envelope .fe-light {
+  background:radial-gradient(ellipse 49% 31% at 50% 31%,#fffff8,#ffdaa98c 49%,transparent)
+}
+.f-envelope .fe-haze {
+  inset:-100% -30% 0;width:160%;height:200%;
+  background:radial-gradient(ellipse closest-side,#fffede 0%,#ffddb98a 32%,#ffca981f 61%,transparent)
+}
+.f-envelope .fe-seal { filter:drop-shadow(1px 3px 2px #68203273);transform-origin:50% 62% }
+.f-envelope .fe-silk { filter:drop-shadow(1px 5px 3px #71193362) }
+.f-envelope .fe-gloss {overflow:hidden; border-radius:1.75% / 2.8%; mix-blend-mode:screen}
+.f-envelope .fe-gloss::before {content:"";position:absolute;inset:0;background:url(../images/grain.svg);opacity:.37}
+.f-envelope .fe-gloss::after {
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(110deg,transparent 25%,#fff5d42b 42%,#fffefda8 50%,#fff3c54d 54%,transparent 75%);
+  transform:translateX(var(--fe-sweep,-100%))
+}
+
+

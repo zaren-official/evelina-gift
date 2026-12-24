@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 180">
+ <defs>
+  <linearGradient id="silk" x2=".22" y2="1">
+   <stop stop-color="#f8bccf"/><stop offset=".18" stop-color="#fff0eb"/><stop offset=".38" stop-color="#e594af"/><stop offset=".74" stop-color="#ad536f"/><stop offset="1" stop-color="#ffced8"/>
+  </linearGradient>
+  <linearGradient id="fold"><stop stop-color="#7d344f"/><stop offset=".32" stop-color="#f4a8ba"/><stop offset=".6" stop-color="#ffe2e7"/><stop offset="1" stop-color="#b35c77"/></linearGradient>
+  <g id="loop">
+   <path fill="url(#fold)" d="M201 69C164 116 146 159 84 135S25 126 2 155Q22 129 40 127L20 114C73 100 117 187 183 64Z"/>
+   <path fill="#913c59" d="M201 72Q133 173 84 135C135 155 150 109 183 67Z"/>
+   <path fill="url(#silk)" stroke="#ffced8" d="M199 62C127 -18 102 2 93 66C85 119 144 81 198 75Z"/>
+   <path fill="#7e314c" d="M101 76Q110 47 191 70C145 69 102 109 101 76"/>
+   <path fill="url(#fold)" d="M115 73Q158 60 193 71Q161 72 120 86Z"/>
+   <path fill="#ffdae4" d="M123 12Q145 5 192 61Q151 21 123 12M134 39Q178 53 191 67Z"/>
+   <path fill="none" stroke="#fff1ed" d="M7 149C57 83 126 218 191 75"/>
+  </g>
+ </defs>
+ <use href="#loop"/><use href="#loop" transform="translate(400 -3) scale(-1 1.05)"/>
+ <rect x="184" y="51" width="32" height="34" rx="10" fill="url(#fold)" transform="rotate(-8 200 68)"/>
+ <path fill="#ffe5e7" d="M200 119Q176 101 188 95Q195 92 200 100Q205 92 212 95Q224 101 200 119"/>
+ <path stroke="#ffd0db" d="M200 84v13"/>
+</svg>

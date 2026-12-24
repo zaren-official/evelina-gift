@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-250 -100 500 200" fill="#ffdae4">
+  <defs>
+    <path id="spark" d="M0-15Q1-1 10 0Q1 1 0 15Q-1 1-10 0Q-1-1 0-15"/>
+    <linearGradient id="silk">
+      <stop stop-color="#ffe2ed" stop-opacity=".85"/>
+      <stop offset=".52" stop-color="#ffacc6" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#ffe2ed" stop-opacity=".6"/>
+    </linearGradient>
+  </defs>
+  <ellipse rx="223" ry="66" fill="none" stroke="url(#silk)"/>
+  <ellipse rx="236" ry="73" fill="none" stroke="#ffdcea" stroke-opacity=".42" stroke-dasharray="1 9" stroke-linecap="round"/>
+  <use href="#spark" transform="translate(-197 -31) rotate(15)"/>
+  <use href="#spark" transform="translate(-214 -43) scale(.43)"/>
+  <use href="#spark" transform="translate(163 45) scale(.74)"/>
+  <circle cx="221" cy="-9" r="3"/>
+  <circle cx="-113" cy="57" r="2.5"/>
+</svg>

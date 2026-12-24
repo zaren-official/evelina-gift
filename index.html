@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#17151a">
+<link rel="icon" href="images/keepsake.svg">
+<title>С днём рождения, Эвелина!</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="motion.css">
+<script defer src="songs/flowers-data.js"></script>
+<script defer src="scenes/painted-stage.js"></script>
+<script defer src="scenes/tools.js"></script>
+<script defer src="scenes/runtime.js"></script>
+<script defer src="tracks.js"></script>
+<link rel="stylesheet" href="finale/envelope.css">
+<link rel="stylesheet" href="finale/finale.css">
+<script defer src="finale/envelope.js"></script>
+<script defer src="finale/particles.js"></script>
+<script defer src="finale/timeline.js"></script>
+<script defer src="finale/letter.js"></script>
+<script defer src="finale/finale.js"></script>
+<script defer src="app.js"></script>
+<link rel="stylesheet" href="easter-eggs/easter-eggs.css">
+<script defer src="easter-eggs/easter-eggs.js"></script>
+</head>
+<body>
+<noscript><style>.welcome{display:none!important}</style><article style="max-width:32rem;margin:10vh auto;padding:24px"><h3>Эвелина, с днём рождения!</h3>
+      <p>Желаю тебе побольше радостных дней, классных впечатлений и людей, с которыми легко быть собой.</p>
+      <p>Пусть получается всё задуманное, а впереди ждёт много приятных сюрпризов.</p>
+      <p class="paper__wish">Улыбайся, мечтай и хорошо отпразднуй свой день! ♡</p></article></noscript>
+<div class="background" aria-hidden="true"><div class="glow glow--one"></div><div class="glow glow--two"></div></div>
+<section class="welcome screen" data-welcome aria-labelledby="welcome-title">
+  <img class="welcome__sparkle" src="images/ribbon.svg" alt="">
+  <p class="eyebrow">музыкальный подарок</p>
+  <h1 id="welcome-title">С днём рождения,<br><em>Эвелина!</em></h1>
+  <p class="welcome__message">Двенадцать песен и одно письмо.<br>Всё это для тебя.</p>
+  <button class="btn" type="button" data-continue>Открыть подарок <svg aria-hidden="true" width="21" height="19" viewBox="0 0 24 22" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 20C9 17 2 12 2 7a5.3 5.3 0 0 1 10-2 5.3 5.3 0 0 1 10 2c0 5-7 10-10 13Z"/></svg></button>
+</section>
+<main data-main hidden>
+  <button class="effects" type="button" data-effects-toggle aria-pressed="false">Пауза эффектов</button>
+  <div class="story">
+  <section class="intro" data-scroll-layer="intro">
+    <div class="turntable" aria-hidden="true">
+      <img src="images/orbit.svg" alt="" data-scroll-layer="orbit">
+      <img src="images/orbit.svg" alt="" data-scroll-layer="echo">
+      <div class="vinyl" data-scroll-layer="record"><span>♡</span></div>
+    </div>
+    <p class="eyebrow">специально для тебя ✦</p>
+    <h1>Пусть этот день<br><em>будет твоим</em></h1>
+    <p>У каждой песни здесь свой маленький мир.</p>
+    <a class="scroll-link" href="#music">К песням <span aria-hidden="true">↓</span></a>
+  </section>
+  <section id="music" class="music" data-scroll-layer="catalog" aria-labelledby="music-title">
+    <p class="eyebrow">музыка для тебя</p>
+    <h2 id="music-title">Что <em>послушаем?</em></h2>
+    <p class="section-note">Нажми на обложку, чтобы открыть песню.</p>
+    <div class="bar"><label class="sr-only" for="search">Поиск по песне или исполнителю</label><input id="search" type="search" placeholder="Песня или исполнитель" autocomplete="off"></div>
+    <div class="grid" data-track-list></div>
+    <p class="search-empty" data-search-empty hidden>Ничего не нашлось. Попробуй другое название.</p>
+    <a class="scroll-link after-music" href="#postcard">К открытке ♡ <span aria-hidden="true">↓</span></a>
+  </section>
+  </div>
+  <section id="postcard" aria-labelledby="postcard-title">
+    <div class="f-invite">
+      <div class="f-sky" aria-hidden="true"></div>
+      <h2 id="postcard-title">И напоследок…<em>Кое-что только для тебя.</em></h2>
+      <button type="button" class="f-open" data-letter-open aria-haspopup="dialog" aria-controls="finale" aria-describedby="sound-note">
+        <span class="f-box" aria-hidden="true">
+          <span class="f-orbits"></span>
+          <span class="f-float"><span class="f-envelope"></span></span>
+        </span>
+        <span class="btn">Открыть открытку <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20C8 17 2 13 2 7.8a5.3 5.3 0 0 1 10-2 5.3 5.3 0 0 1 10 2C22 13 16 17 12 20Z"/></svg></span>
+      </button>
+      <span id="sound-note">Лучше со звуком ♡</span>
+      <div class="f-glare" aria-hidden="true"></div>
+    </div>
+  </section>
+</main>
+<dialog id="finale" aria-label="Ты — источник света">
+  <div class="f-world" aria-hidden="true"><div class="f-stage"></div></div>
+  <div class="f-veil" aria-hidden="true"></div>
+  <div class="f-light" aria-hidden="true"></div>
+  <div class="f-intro"></div>
+  <canvas class="f-stars" aria-hidden="true"></canvas>
+  <div class="f-dedication">Для тебя,<em>Эвелина <span>♡</span></em></div>
+  <div class="f-hud">
+    <header class="f-header">
+      <button class="f-icon" type="button" data-letter-close aria-label="Закрыть открытку" autofocus></button>
+      <div class="f-track"><img alt="" width="38" height="38"><div><strong>Ослепительна</strong><small>KSB muzic</small></div></div>
+      <button class="f-icon" type="button" data-fx aria-label="Декоративные эффекты" aria-pressed="true"></button>
+      <button class="f-icon" type="button" data-fold aria-controls="letter" aria-expanded="false" aria-label="Раскрыть письмо"></button>
+    </header>
+    <div class="f-lyrics lyrics" data-letter-lyrics role="region" aria-label="Строки песни"></div>
+    <div class="f-transport">
+      <p class="f-status" role="status"></p>
+      <button class="f-film" type="button" title="Клип с начала" aria-label="Клип с начала" hidden>Клип с начала</button>
+      <div class="f-buttons">
+        <button type="button" class="f-icon" data-again aria-label="Пережить ещё раз"></button>
+        <button type="button" class="f-icon" data-letter-play aria-label="Пауза"></button>
+        <button type="button" class="f-icon" data-sound aria-label="Выключить звук"></button>
+      </div>
+      <div class="f-progress"><span>0:00</span><input type="range" min="0" max="1" step="0.01" value="0" aria-label="Позиция песни"><span>—:—</span></div>
+    </div>
+  </div>
+  <div class="f-ending" hidden>
+    <button class="f-icon f-exit" type="button" aria-label="Закрыть открытку"></button>
+    <div class="f-last">
+      <h2 tabindex="-1">С днём рождения, <br><em>Эвелина.</em></h2>
+      <p>Спасибо, что ты есть. ♡</p>
+      <img src="finale/cats.svg" alt="Два котика под одной звездой">
+      <div class="f-actions">
+        <button type="button" class="btn" data-replay>Пережить ещё раз</button>
+        <button type="button" data-read>Перечитать письмо</button>
+        <button type="button" data-home>Вернуться на главную</button>
+      </div>
+    </div>
+  </div>
+  <div class="f-area" hidden>
+    <article id="letter" data-letter aria-labelledby="letter-title">
+      <div class="f-scroll" tabindex="0" role="region" aria-labelledby="letter-title">
+        <button type="button" class="f-icon" data-tuck aria-label="Свернуть письмо"></button>
+        <img src="images/keepsake.svg" alt="Котик обнимает пластинку с сердечком">
+        <h3 id="letter-title">Эвелина, с днём рождения!</h3>
+      <p>Желаю тебе побольше радостных дней, классных впечатлений и людей, с которыми легко быть собой.</p>
+      <p>Пусть получается всё задуманное, а впереди ждёт много приятных сюрпризов.</p>
+      <p class="paper__wish">Улыбайся, мечтай и хорошо отпразднуй свой день! ♡</p>
+      </div>
+    </article>
+  </div>
+</dialog>
+<section class="player" data-player hidden aria-labelledby="player-title">
+  <div class="player__scene" data-scene aria-hidden="true"></div>
+  <div class="player__shade" aria-hidden="true"></div>
+  <header class="player__header f-header">
+    <button class="f-icon" type="button" data-back aria-label="Вернуться к песням">←</button>
+    <div class="now f-track"><img data-cover alt="" width="38" height="38"><div><strong id="player-title" data-title></strong><span data-artist></span></div></div>
+
+  </header>
+  <div class="lyrics f-lyrics" data-lyrics aria-label="Строки песни"></div>
+  <div class="player__bottom">
+    <p class="player__status" data-status role="status"></p>
+    <button type="button" class="restart" data-preview-toggle hidden>Остановить движение</button>
+    <div class="f-buttons">
+      <button class="f-icon" data-prev aria-label="Предыдущая песня"></button>
+      <button class="f-icon" data-restart aria-label="С начала"></button>
+      <button class="f-icon" data-play aria-label="Воспроизвести песню"></button>
+      <button class="f-icon" data-mute aria-label="Выключить звук"></button>
+      <button class="f-icon" data-next aria-label="Следующая песня"></button>
+    </div>
+    <div class="f-progress"><span data-time>0:00</span><input id="seek" aria-label="Позиция песни" data-seek type="range" min="0" max="1" step=".01" value="0"><span data-duration>—:—</span></div>
+  </div>
+</section>
+</body>
+</html>
+
+

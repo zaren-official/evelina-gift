@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+ <defs>
+  <linearGradient id="lining" x2="0" y2="1"><stop stop-color="#f8c7c9"/><stop offset="1" stop-color="#bb687c"/></linearGradient>
+  <linearGradient id="paper" x2=".28" y2="1"><stop stop-color="#fff5df"/><stop offset=".6" stop-color="#ffe4d7"/><stop offset="1" stop-color="#efb2b7"/></linearGradient>
+  <path id="spark" fill="#aa6939" d="M0-10Q1 0 7 0Q1 0 0 10Q-1 0-7 0Q-1 0 0-10"/>
+  <g id="vine" fill="none" stroke="#ae6561" stroke-width="1.3">
+   <path d="M16 234Q36 233 76 202M36 228q-23-4-9-18q4 11 9 18M47 222q-4-16 7-25q2 15-7 25M54 217q17 2 22-4q-12-4-22 4M39 227q7 11 20 3q-10-6-20-3"/>
+   <use href="#spark" x="85" y="194" stroke="none"/>
+   <use href="#spark" transform="translate(97 210) scale(.5)" stroke="none"/>
+  </g>
+ </defs>
+ <path fill="url(#lining)" d="M0 0L200 146L400 0V250H0Z"/>
+ <path fill="#90404b" opacity=".3" d="M0 238L183 105Q200 91 217 105L400 238V250H0Z"/>
+ <path fill="url(#paper)" stroke="#ffeddf" d="M0 244L182 109Q200 95 218 109L400 244V250H0Z"/>
+ <path fill="none" stroke="#be7a67" stroke-dasharray="3 4" d="M14 240L185 116Q200 104 215 116L386 240Z"/>
+ <use href="#vine"/><use href="#vine" transform="translate(400 0) scale(-1 1)"/>
+ <path fill="#ad5262" d="M200 225C163 203 194 193 200 207C206 193 237 203 200 225"/>
+ <path stroke="#b56a54" d="M134 212h42m48 0h42"/>
+ <use href="#spark" transform="translate(127 212) scale(.55)"/><use href="#spark" transform="translate(273 212) scale(.55)"/>
+</svg>

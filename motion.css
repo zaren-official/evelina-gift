@@ -1,0 +1,100 @@
+/* Keep the button in place and interactive throughout the entrance. */
+@keyframes button-light { from { opacity:.76 } }
+.story { overflow-x:clip }
+.turntable { position:relative; flex:none; margin-bottom:1rem }
+.turntable .vinyl { position:relative; margin:0 }
+.turntable img {
+  position:absolute;
+  width:min(340%, 98vw);
+  top:50%;
+  left:50%;
+  translate:-50% -50%;
+  pointer-events:none;
+}
+[data-scroll-layer="orbit"] { transform:rotate(-14deg) }
+[data-scroll-layer="echo"] { transform:rotate(18deg) scale(.84); opacity:.5 }
+.envelope::after {
+  content:"";
+  position:absolute;
+  inset:-40% -50%;
+  background:center / contain no-repeat url(images/orbit.svg);
+  z-index:-1;
+  pointer-events:none;
+}
+.postcard { overflow:clip }
+
+@keyframes recess {
+  0%, 9% { transform:none; opacity:1 }
+  52% { opacity:.78 }
+  100% { transform:translateY(-13svh) scale(.78); opacity:0 }
+}
+@keyframes spin-record {
+  58% { transform:translateY(-1svh) rotate(142deg) scale(1.25) }
+  to { transform:translateY(-3svh) rotate(245deg) scale(1.55) }
+}
+@keyframes sweep {
+  to { transform:translateY(-7svh) rotate(33deg) scale(1.84); opacity:.28 }
+}
+@keyframes counter-sweep {
+  to { transform:translateY(-6svh) rotate(-52deg) scale(1.27); opacity:1 }
+}
+@keyframes lift-panel {
+  from { transform:perspective(1400px) rotateX(-7deg) scale(.91) }
+  to { transform:none }
+}
+@keyframes rise {
+  from { translate:0 36px; scale:.94; opacity:0 }
+  to { translate:0 0; scale:1; opacity:1 }
+}
+@keyframes deliver {
+  from { transform:perspective(550px) translateY(48px) rotateX(38deg) rotate(15deg) scale(.58); opacity:0 }
+  76% { transform:perspective(550px) translateY(-4px) rotateX(0) rotate(-8deg) scale(1.04); opacity:1 }
+  to { transform:perspective(550px) translateY(0) rotateX(0) rotate(-5deg) scale(1); opacity:1 }
+}
+
+@media (prefers-reduced-motion:no-preference) and (min-height:660px) {
+  @supports (animation-timeline:scroll(root)) and (animation-range:0px 90svh) {
+    body:not(.effects-paused) .intro.fits:not(:has(:focus-visible)) {
+      position:sticky;
+      top:0;
+      animation:recess auto linear both;
+      animation-timeline:scroll(root);
+      animation-range:0px 78svh;
+    }
+    body:not(.effects-paused) .fits [data-scroll-layer] {
+      animation:spin-record auto linear both;
+      animation-timeline:scroll(root);
+      animation-range:0px 68svh;
+    }
+    body:not(.effects-paused) .fits [data-scroll-layer="orbit"] { animation-name:sweep }
+    body:not(.effects-paused) .fits [data-scroll-layer="echo"] { animation-name:counter-sweep }
+  }
+}
+
+/* Ranges refer to the top edge crossing the viewport, independent of list length. */
+@media (prefers-reduced-motion:no-preference) and (min-height:500px) {
+  @supports (animation-timeline:view()) and (animation-range:cover 0px cover 40svh) {
+    body:not(.effects-paused) .music {
+      transform-origin:50% 0;
+      animation:lift-panel auto ease-out backwards;
+      animation-timeline:view();
+      animation-range:cover 6svh cover 58svh;
+    }
+    body:not(.effects-paused) :is(.card, .music h2, .postcard h2, .envelope) {
+      animation:rise auto cubic-bezier(.22,.62,.34,1) both;
+      animation-timeline:view();
+      animation-range:cover var(--start, 0svh) cover calc(26svh + var(--start, 0svh));
+    }
+    .card:nth-child(even) { --start:4svh }
+    @media (min-width:701px) {
+      .card:nth-child(4n+3) { --start:8svh }
+      .card:nth-child(4n) { --start:12svh }
+    }
+    body:not(.effects-paused) .postcard .envelope {
+      animation-name:deliver;
+      animation-range:cover 0px cover 44svh;
+    }
+    body:not(.effects-paused) .card:focus-visible { animation:none }
+  }
+}
+

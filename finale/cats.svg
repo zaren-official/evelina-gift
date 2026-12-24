@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 152" fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <defs>
+  <linearGradient id="cream" x2=".28" y2="1"><stop stop-color="#fffaf0"/><stop offset="1" stop-color="#ffcebe"/></linearGradient>
+  <linearGradient id="smoke" x2=".34" y2="1"><stop stop-color="#b997a7"/><stop offset="1" stop-color="#573d55"/></linearGradient>
+  <path id="star" d="M0-12Q1-1 8 0Q1 1 0 12Q-1 1-8 0Q-1-1 0-12" fill="#ffdfa1"/>
+  <g id="kitten" stroke="#632d41" stroke-width="2.2">
+   <path d="M83 133C40 143 16 117 29 99C42 82 57 100 44 106S48 129 78 115" />
+   <path d="M82 89C64 81 63 67 70 54Q64 32 69 21Q78 21 97 38Q111 34 127 39Q139 24 149 24L148 56Q164 77 142 91Q161 112 149 134Q112 142 73 135Q60 113 82 89Z"/>
+   <path fill="#f3a5ae" stroke="none" d="M75 48L74 28L91 41ZM133 42L144 32L143 51Z"/>
+   <path d="M87 64q7 9 13-1m24 1q7 8 13-1M106 73q4 5 7-1q4 5 7 0M58 67l20 3m-17 8 16-3m64-4 14-4m-13 9 13 3" fill="none"/>
+   <path stroke="#f591a1" stroke-width="6" d="M89 76h6m35 0h6"/>
+   <path fill="#66384c" d="M111 69h5l-3 2Z"/>
+   <path d="M93 112Q82 134 99 136Q114 138 110 116M127 115Q119 138 136 136Q148 133 142 115"/>
+   <path fill="#fc93aa" d="M111 101Q88 83 92 101Q89 116 111 103Q132 118 130 102Q134 87 111 101Z"/>
+   <circle cx="111" cy="102" r="5" fill="#ffd7cc"/>
+  </g>
+ </defs>
+ <ellipse cx="155" cy="137" rx="126" ry="5" fill="#efb6bd" opacity=".22"/>
+ <use href="#kitten" fill="url(#smoke)" transform="translate(307 -1) scale(-1 1) rotate(5 111 118)" style="stroke:#ffdfcd"/>
+ <use href="#kitten" fill="url(#cream)" transform="rotate(6 111 105)"/>
+ <path d="M157 31C126 12 148 2 157 15C166 1 185 14 157 31" fill="#ffb5cc" stroke="#ffdfdc"/>
+ <use href="#star" x="35" y="59"/><use href="#star" x="262" y="70"/><use href="#star" transform="translate(54 44) scale(.47)"/><use href="#star" transform="translate(281 51) scale(.6)"/>
+</svg>

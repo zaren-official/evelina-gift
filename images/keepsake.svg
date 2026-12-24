@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 100">
+ <defs>
+  <radialGradient id="fur"><stop stop-color="#fffaf2"/><stop offset="1" stop-color="#ffd9cd"/></radialGradient>
+  <linearGradient id="disc" x2=".8" y2="1"><stop stop-color="#24192c"/><stop offset=".34" stop-color="#705268"/><stop offset=".5" stop-color="#382438"/><stop offset=".8" stop-color="#251b29"/><stop offset="1" stop-color="#866272"/></linearGradient>
+  <path id="star" d="M0-12Q1 0 8 0Q1 1 0 12Q-1 1-8 0Q-1 0 0-12" fill="#c28a49"/>
+ </defs>
+ <ellipse cx="113" cy="92" rx="70" ry="4" fill="#c8707840"/>
+ <g stroke="#743e4d" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+  <path fill="url(#fur)" d="M83 86C46 106 23 71 50 58C62 51 71 66 58 68C44 71 57 88 76 74Z"/>
+  <path fill="url(#fur)" d="M71 57Q59 47 67 34Q64 18 69 8Q78 10 89 21Q99 18 111 22Q125 11 131 12L130 36Q137 50 121 60L121 88Q88 96 68 89Q60 76 71 57Z"/>
+  <path fill="#ed99a1" stroke="none" d="M71 29L72 15L83 23ZM116 24L127 18L125 32Z"/>
+  <path fill="none" d="M79 39q4 7 9 0m17 0q4 7 9 0M92 46q3 4 5-1q2 5 5 1M60 44l12 2m-11 6 11-2m49-5 15-3m-14 7 13 2"/>
+  <path fill="#874552" d="M95 43h4l-2 2Z"/>
+  <path stroke="#f4979c" stroke-width="5" d="M79 48h5m25 0h5"/>
+  <circle cx="133" cy="65" r="28" fill="url(#disc)" stroke="#341f32"/>
+  <g fill="none" stroke="#ffe0bd" stroke-width=".6" opacity=".58"><circle cx="133" cy="65" r="24"/><circle cx="133" cy="65" r="21"/><circle cx="133" cy="65" r="15"/></g>
+  <circle cx="133" cy="65" r="10" fill="#ffa8bd"/>
+  <path fill="#963954" stroke="none" d="M133 71Q123 62 130 61L133 63Q137 58 139 63Q140 65 133 71"/>
+  <path fill="url(#fur)" d="M83 64Q88 74 105 63C116 57 121 71 111 76Q91 86 79 75M156 55C172 52 168 75 157 71Q149 69 156 55Z"/>
+ </g>
+ <use href="#star" x="44" y="33"/><use href="#star" x="183" y="62"/><use href="#star" transform="translate(24 48) scale(.5)"/>
+ <path fill="#c45774" d="M157 30C129 15 152 6 156 17C167 4 179 22 157 30"/>
+ <path stroke="#884555" stroke-width="2" fill="none" d="M181 34V19l12-3v14"/><g fill="#884555"><ellipse cx="178" cy="34" rx="4" ry="3"/><ellipse cx="190" cy="30" rx="4" ry="3"/></g>
+</svg>

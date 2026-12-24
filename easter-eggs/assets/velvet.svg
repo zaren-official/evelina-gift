@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 800" preserveAspectRatio="none">
+<defs>
+ <linearGradient id="silk" x2="1" y2=".07"><stop stop-color="#110f19"/><stop offset=".18" stop-color="#402336"/><stop offset=".31" stop-color="#1b1323"/><stop offset=".52" stop-color="#51283d"/><stop offset=".69" stop-color="#27172b"/><stop offset=".87" stop-color="#682f49"/><stop offset="1" stop-color="#321c30"/></linearGradient>
+ <linearGradient id="rim"><stop stop-color="#421e37"/><stop offset=".6" stop-color="#874159"/><stop offset="1" stop-color="#ea98a1"/></linearGradient>
+ <linearGradient id="shade" x2="0" y2="1"><stop stop-color="#0e0b15" stop-opacity=".85"/><stop offset=".3" stop-color="#100a18" stop-opacity=".03"/><stop offset=".58" stop-color="#190d1f" stop-opacity=".6"/><stop offset=".85" stop-color="#1b0e24" stop-opacity="0"/><stop offset="1" stop-color="#100d16" stop-opacity=".82"/></linearGradient>
+ <path id="drape" d="M-5 -2H396Q356 292 122 436C162 545 228 595 235 810H-5"/>
+</defs>
+<use href="#drape" fill="url(#silk)"/>
+<path fill="url(#rim)" d="M380 0Q365 214 122 436Q361 300 396 0M122 436Q203 597 210 800H235Q229 618 122 436"/>
+<path fill="#130f1e" d="M323 0Q309 240 102 440Q345 234 353 0M217 0Q229 238 69 440Q265 234 250 0M92 0Q84 238 18 440Q147 203 139 0M83 438Q161 595 121 800H174Q180 611 83 438M44 433Q78 604 18 800H64Q91 571 44 433"/>
+<path fill="#9e5469" opacity=".34" d="M291 0Q297 241 81 439Q283 211 270 0M180 0Q199 215 54 438Q180 164 161 0M111 440Q148 506 196 800H179Q167 590 111 440M60 440Q118 590 86 800H103Q126 589 60 440"/>
+<use href="#drape" fill="url(#shade)"/>
+<g fill="none" stroke="#f8b597">
+ <path d="M396 0Q356 292 122 436C162 545 228 595 235 810" opacity=".75" stroke-width="1.5"/>
+ <path d="M390 0Q349 289 113 435C153 545 220 595 227 810" opacity=".65" stroke-dasharray="2 5"/>
+ <path d="M403 0Q363 295 131 440C171 545 237 595 244 810" opacity=".85" stroke-width="3" stroke-linecap="round" stroke-dasharray=".1 8"/>
+ <path d="M-5 416Q65 439 127 430M-5 439Q65 452 127 431" stroke-width="6" stroke="#b37b66"/>
+ <path d="M-5 414Q65 437 127 428M-5 437Q65 450 127 429" stroke-width="2.7" stroke-dasharray="3 2"/>
+</g></svg>

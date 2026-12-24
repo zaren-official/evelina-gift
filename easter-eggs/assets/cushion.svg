@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 140">
+<defs>
+ <radialGradient id="fabric" cx=".49" cy=".01" r=".92"><stop stop-color="#38182c"/><stop offset=".39" stop-color="#7c354b"/><stop offset=".7" stop-color="#ce7189"/><stop offset=".87" stop-color="#a14060"/><stop offset="1" stop-color="#491d35"/></radialGradient>
+ <linearGradient id="piping" x2="0" y2="1"><stop stop-color="#ffd7b2"/><stop offset=".45" stop-color="#c08565"/><stop offset=".72" stop-color="#ffe2b7"/><stop offset="1" stop-color="#a25e52"/></linearGradient>
+ <pattern id="tuft" width="56" height="42" patternUnits="userSpaceOnUse"><path d="M0 21L28 0L56 21L28 42Z" stroke="#ffbad0" opacity=".26" fill="none"/><circle cx="28" cy="21" r="2" fill="#ffd7b2" opacity=".43"/></pattern>
+ <g id="fringe"><path d="M26 50Q28 70 14 84" stroke="#f7bd91" stroke-width="3" fill="none"/><path d="M13 81Q1 90 5 124L30 127Q28 95 13 81" fill="url(#piping)"/><path d="M12 89Q7 102 9 124M14 89L16 126M16 90Q22 105 24 126" fill="none" stroke="#995055"/><circle cx="14" cy="82" r="7" fill="url(#piping)"/></g>
+</defs>
+<ellipse cx="273" cy="117" rx="240" ry="17" fill="#100b14" opacity=".7"/>
+<path fill="url(#fabric)" stroke="#ffb5ad" d="M26 47Q37 13 88 23Q250 -6 447 21Q495 16 514 47C493 62 536 109 433 117Q268 143 96 114C9 105 49 69 26 47Z"/>
+<path fill="url(#tuft)" d="M32 50Q270 99 509 50Q515 101 445 112Q271 142 79 110Q29 99 32 50"/>
+<path fill="#41192c" opacity=".5" d="M32 51Q221 86 505 50Q355 110 32 51M63 37Q120 44 174 38Q123 57 63 37M84 82L140 85L41 69M488 82L404 90L502 68"/>
+<path fill="none" stroke="url(#piping)" stroke-width="5" d="M24 47Q267 97 516 47"/>
+<path fill="none" stroke="#ffe0bf" stroke-linecap="round" stroke-dasharray="1 6" stroke-width="3" d="M30 50Q267 103 510 50"/>
+<use href="#fringe"/><use href="#fringe" transform="translate(540 0) scale(-1 1)"/>
+</svg>
